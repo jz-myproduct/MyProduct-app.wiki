@@ -15,6 +15,6 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 
 The app is using the MVC patttern. Most of Symfony best practises are followed. Some notes on app structure:
 
-* Entities are not used in Symfony form. For each form is created custom data class (in `src/FormRequest`)
+* Entities are not used in Symfony form. Custom data class (in `src/FormRequest`) is crated for each form. If necessary, custom Constraint is created in `src/Constraint`)
 
 
