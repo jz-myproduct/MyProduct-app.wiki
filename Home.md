@@ -9,7 +9,7 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 * Twig 2.0
 * Doctrine 2
 * MySQL
-* Bootstrap, jQuery and Bootstrap Confirmation
+* Bootstrap, jQuery and [Bootstrap confirmation](https://ethaizone.github.io/Bootstrap-Confirmation/)
 
 ## App structure
 
