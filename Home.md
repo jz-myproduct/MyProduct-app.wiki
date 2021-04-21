@@ -7,7 +7,7 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 * PHP 7.4 (will be updated to PHP 8 soon)
 * Symfony 5
 * Twig 2.0
-* DoctrineBundle
+* Doctrine 2
 * MySQL
 * Bootstrap, jQuery and Bootstrap Confirmation
 
@@ -15,6 +15,7 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 
 The app is using the MVC patttern. Most of Symfony best practises are followed. Some notes on app structure:
 
-* Entities are not used in Symfony form. Custom data class (in `src/FormRequest`) is crated for each form. If necessary, custom Constraint is created in `src/Constraint`)
+* Entities are not used in Symfony form. Custom data class (in `src/FormRequest`) is created for each form. If necessary, custom Constraint is created in `src/Constraint`).
+* Handler (in `src/Handler`) is created for each controller action that edits entity/entities. Handlers are also created for complex redirect logic.
 
 
