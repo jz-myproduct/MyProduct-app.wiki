@@ -1,6 +1,6 @@
 Welcome to the app wiki!
 
-For basic information see Readme file.
+For basic information see [Readme file](https://github.com/jz-myproduct/app/blob/master/README.md).
 
 ## Tech stack
 
