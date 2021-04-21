@@ -30,10 +30,10 @@ The app is using the MVC patttern.
 
 `tests`
 
-`translations`
+translations
 
-`var`
+var
 
-`vendor`
+vendor
 ````
 
