@@ -13,27 +13,8 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 
 ## App structure
 
-The app is using the MVC patttern.
+The app is using the MVC patttern. Most of Symfony best practises are followed. Some notes on app structure:
 
-``
-`bin`
+* Entities are not used in Symfony form. For each form is created custom data class (in `src/FormRequest`)
 
-`confing`
-
-`migrations`
-
-`public`
-
-`src`
-
-`templates`
-
-`tests`
-
-translations
-
-var
-
-vendor
-````
 
