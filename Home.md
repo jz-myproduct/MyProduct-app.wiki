@@ -16,4 +16,15 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 The app is using the MVC patttern.
 
 ``
+bin
+confing
+migrations
+public
+src
+templates
+tests
+translations
+var
+vendor
+``
 
