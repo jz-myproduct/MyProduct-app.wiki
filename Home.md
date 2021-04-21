@@ -13,7 +13,7 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 
 ## App structure
 
-The app is using the MVC patttern. Most of Symfony best practises are followed. 
+The app is using the MVC patttern. Most of the [Symfony best practises](https://symfony.com/doc/current/best_practices.html) are followed. 
 
 Some notes on the app structure:
 
