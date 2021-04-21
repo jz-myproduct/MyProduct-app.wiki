@@ -16,24 +16,24 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 The app is using the MVC patttern.
 
 ``
-bin
+`bin`
 
-confing
+`confing`
 
-migrations
+`migrations`
 
-public
+`public`
 
-src
+`src`
 
-templates
+`templates`
 
-tests
+`tests`
 
-translations
+`translations`
 
-var
+`var`
 
-vendor
-``
+`vendor`
+````
 
