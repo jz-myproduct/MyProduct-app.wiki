@@ -17,14 +17,23 @@ The app is using the MVC patttern.
 
 ``
 bin
+
 confing
+
 migrations
+
 public
+
 src
+
 templates
+
 tests
+
 translations
+
 var
+
 vendor
 ``
 
