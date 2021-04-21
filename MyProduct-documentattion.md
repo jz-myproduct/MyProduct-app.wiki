@@ -1,5 +1,3 @@
-# MyProduct documentation
-
 For basic information see Readme file.
 
 ## Tech stack
