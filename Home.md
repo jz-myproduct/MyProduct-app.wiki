@@ -7,5 +7,6 @@ For basic information see Readme file.
 * PHP 7.4 (will be updated to PHP 8 soon)
 * Symfony 5
 * Twig 2.0
-* Doctrine 2
+* DoctrineBundle
 * MySQL 8
+* Bootstrap, jQuery and Bootstrap Confirmation
