@@ -8,5 +8,12 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 * Symfony 5
 * Twig 2.0
 * DoctrineBundle
-* MySQL 8
+* MySQL
 * Bootstrap, jQuery and Bootstrap Confirmation
+
+## App structure
+
+The app is using the MVC patttern.
+
+``
+
