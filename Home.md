@@ -13,7 +13,7 @@ For basic information see [Readme file](https://github.com/jz-myproduct/app/blob
 
 ## App structure
 
-The app is using the MVC patttern. Most of Symfony best practises are followed. Some notes on app structure:
+The app is using the MVC patttern. Most of Symfony best practises are followed. Some notes on the app structure:
 
 * Entities are not used in Symfony form. Custom data class (in `src/FormRequest`) is created for each form. If necessary, custom Constraint is created in `src/Constraint`).
 * Handler (in `src/Handler`) is created for each controller action that edits entity/entities. Handlers are also created for complex redirect logic.
